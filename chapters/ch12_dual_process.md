@@ -7,7 +7,7 @@
 
 > **RUNNING EXAMPLE (ILLUSTRATIVE, HYPOTHETICAL STUDY) --- MAYA'S MODEL**
 >
-> Maya is watching two regimes collide.
+> Maya is watching two regimes collide. (The study is hypothetical: it has not been run, and its subjects and numbers are constructed to illustrate the predictions of Section 12.6.)
 >
 > She has designed an experiment that no one in the dual-process literature has attempted before. Her subjects --- thirty-two undergraduates and four language models --- are evaluating moral dilemmas that vary systematically in what she calls *curvature load*: the degree to which the scenario presents conflicting moral dimensions that resist simple resolution.
 >
@@ -17,7 +17,7 @@
 >
 > Maya varies curvature load across five levels, from flat (one salient harm dimension, no conflicts) to extreme (four or more conflicting harm dimensions with no dominant resolution). At each level, she measures three things: response latency (how long the subject deliberates), fMRI activation in the dorsolateral prefrontal cortex (dlPFC, associated with deliberate reasoning), and the dimensionality of the reasoning trajectory (estimated from the fMRI time series via PCA).
 >
-> The human results are stunning in their clarity.
+> The illustrative human results show the predicted pattern.
 >
 > At curvature levels 1 and 2 (flat to mild), response latencies average 4.2 seconds. The dlPFC activation is at baseline. The reasoning trajectory is low-dimensional --- typically 1 to 2 principal components capture 85% of the variance. The subjects are following the gradient. They see the obvious answer, and they take it. This is System 1.
 >
@@ -27,9 +27,9 @@
 >
 > Then she turns to the language models. She feeds the same scenarios, at the same five curvature levels, to Claude, Flash 3, Pro, Flash 2.5, and Flash 2.0. She measures response length (the analogue of response latency), chain-of-thought complexity (the analogue of trajectory dimensionality), and verdict stability across replications (the analogue of confidence).
 >
-> The models show the same phase transition.
+> In the scenario, the models show the same phase transition.
 >
-> At low curvature, responses are short and confident. At high curvature, responses are long, multi-branched, and less stable. The transition point is model-specific: Claude transitions early (it engages deliberate processing at lower curvature, consistent with its narrow-channel profile from Chapter 10), while Flash 2.0 transitions late (it follows the gradient longer before switching, consistent with its adaptive-baseline profile). But every model transitions. The dual-process structure is not a human peculiarity. It is a geometric inevitability.
+> At low curvature, responses are short and confident. At high curvature, responses are long, multi-branched, and less stable. The transition point is model-specific: Claude transitions early (it engages deliberate processing at lower curvature, consistent with its narrow-channel profile from Chapter 10), while Flash 2.0 transitions late (it follows the gradient longer before switching, consistent with its adaptive-baseline profile). But every model transitions. The scenario illustrates the chapter's claim that the dual-process structure is not a human peculiarity but a consequence of the geometry; no run reported in this book tests it.
 >
 > Maya writes: *"System 1 and System 2 are not two systems. They are two regimes of a single geometric process, separated by a curvature threshold. Every cognitive system --- biological or artificial --- that navigates a manifold with variable curvature will exhibit this transition. The dual-process theory is not a psychological hypothesis. It is a theorem of geometric cognition."*
 
@@ -214,7 +214,7 @@ The unification has explanatory power that the two-system view lacks. Consider t
 
 **Base rate neglect.** When presented with base rate information (10% of cabs are blue) and witness testimony (the witness says the cab was blue, with 80% accuracy), most subjects neglect the base rate and judge the cab to be blue. The two-system account says: System 1 anchors on the testimony; System 2 fails to correct. But why does System 2 fail? The geometric account says: the manifold is not sufficiently curved at this point --- the conflict between testimony and base rate is a shallow curvature (one dimension slightly contradicts another), below the curvature threshold $\kappa^{\ast}$. The system stays in gradient-following mode, and the gradient follows the testimony (which is more salient, contributing more to the heuristic field) rather than the base rate. Subjects who get the answer right are those with a lower $\kappa^{\ast}$ --- they detect the shallow curvature and engage geodesic computation.
 
-**Framing effects.** The same problem, framed differently, produces different answers. The two-system account says: System 1 is influenced by the frame; System 2 fails to correct. The geometric account says: the framing changes the heuristic field $h(x)$ without changing the manifold $\mathcal{M}$ or its curvature. The gradient-following trajectory changes (because the gradient of a different heuristic is a different vector), but the geodesic does not (because the geodesic depends on the metric and curvature, not the heuristic). If the curvature is low, the system follows the frame-dependent gradient (System 1) and produces a frame-dependent answer. If the curvature is high, the system computes the frame-independent geodesic (System 2) and produces a frame-independent answer. This predicts that framing effects should be smaller for high-curvature problems --- a prediction confirmed by data showing that framing effects diminish for morally complex dilemmas where subjects are forced into deliberation.
+**Framing effects.** The same problem, framed differently, produces different answers. The two-system account says: System 1 is influenced by the frame; System 2 fails to correct. The geometric account says: the framing changes the heuristic field $h(x)$ without changing the manifold $\mathcal{M}$ or its curvature. The gradient-following trajectory changes (because the gradient of a different heuristic is a different vector), but the geodesic does not (because the geodesic depends on the metric and curvature, not the heuristic). If the curvature is low, the system follows the frame-dependent gradient (System 1) and produces a frame-dependent answer. If the curvature is high, the system computes the frame-independent geodesic (System 2) and produces a frame-independent answer. This predicts that framing effects should be smaller for high-curvature problems. The prediction is untested here: the book cites no data on framing effects by dilemma difficulty, and Section 2.11 argues from nearly balanced gradients that framing effects should be larger for harder dilemmas.
 
 **The bat-and-ball problem.** "A bat and a ball cost \$1.10 in total. The bat costs \$1.00 more than the ball. How much does the ball cost?" Most subjects answer \$0.10 (gradient following: the heuristic "\$1.10 minus \$1.00" produces \$0.10). The correct answer is \$0.05 (geodesic computation: solving the system of equations $b + p = 1.10$, $b - p = 1.00$ yields $p = 0.05$). The geometric account: the manifold for this problem has a curvature spike at the point where the naive answer (\$0.10) fails the constraint check (\$0.10 + \$1.10 = \$1.20, not \$1.10). Subjects with a low $\kappa^{\ast}$ detect this curvature spike and switch to System 2. Subjects with a high $\kappa^{\ast}$ follow the gradient past the spike and produce the incorrect answer.
 

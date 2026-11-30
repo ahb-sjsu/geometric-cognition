@@ -7,7 +7,7 @@
 
 > **RUNNING EXAMPLE (ILLUSTRATIVE, HYPOTHETICAL CASE) --- MAYA'S MODEL**
 >
-> Maya is looking at a metric that will not hold still.
+> Maya is looking at a metric that will not hold still. (Marcus, his data and the study are hypothetical: no such study has been run, and the chapter's geometric characterizations are proposals, not clinical findings.)
 >
 > Her clinical colleague, Dr. Priya Anand, has referred a patient --- Marcus, age 28, recently diagnosed with ADHD --- for Maya's geometric cognition study. Marcus has agreed to undergo the same battery of cognitive tasks that Maya uses for her AI benchmarks, adapted for human administration. The data, Priya suggests, might reveal something that the clinical assessments miss.
 >
@@ -17,9 +17,9 @@
 >
 > She computes the metric on Marcus's attention space for each block. In the high-performance blocks, the metric is sharp: the attention dimension that separates target from distractor is well-defined, with a clear peak in the metric component along the task-relevant direction. In the low-performance blocks, the metric is diffuse: the attention dimension is flattened, and the metric component along the task-relevant direction drops to near-zero. The metric is oscillating between a focused state (where the task-relevant dimension dominates) and a diffuse state (where all dimensions contribute equally, and distractors are as "close" to the current state as targets).
 >
-> Marcus's ADHD is not an attention deficit. It is a **metric instability**: the attention metric fluctuates unpredictably, cycling between states of sharp focus and states of diffuse, undifferentiated attention. The instability is not random; it has a characteristic timescale (8--12 trials, corresponding to roughly 2--3 minutes) and a characteristic amplitude (the metric component swings between sharp and flat). But it is unpredictable: there is no external trigger for the oscillations. The metric is autonomously unstable.
+> In the scenario, Maya reads Marcus's ADHD not as an attention deficit but as a **metric instability**: the attention metric fluctuates unpredictably, cycling between states of sharp focus and states of diffuse, undifferentiated attention. The instability is not random; it has a characteristic timescale (8--12 trials, corresponding to roughly 2--3 minutes) and a characteristic amplitude (the metric component swings between sharp and flat). But it is unpredictable: there is no external trigger for the oscillations. The metric is autonomously unstable.
 >
-> Maya shares the results with Priya. "This explains the clinical picture," Priya says. "Marcus can hyperfocus for minutes, then lose the thread completely. The standard description --- 'can't pay attention' --- is wrong. He can pay extraordinary attention. He just can't *maintain* the metric configuration that supports it."
+> Maya shares the results with Priya. "This would explain the clinical picture," Priya says. "Marcus can hyperfocus for minutes, then lose the thread completely. The standard description --- 'can't pay attention' --- is wrong. He can pay extraordinary attention. He just can't *maintain* the metric configuration that supports it."
 >
 > Maya pulls up her AI benchmark data for comparison. Claude's attention metric is stable but narrow (rank-1, as documented in Chapter 10). Flash 3's metric is stable and wide (isotropic). Marcus's metric is wide when it is on and narrow when it is off, but its defining feature is neither width nor narrowness --- it is *instability*. His metric configuration varies over time in a way that no AI model's does.
 >

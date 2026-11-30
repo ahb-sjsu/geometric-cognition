@@ -232,7 +232,7 @@ $$\kappa(t) = \frac{\Vert\dot{\gamma}(t) \times \ddot{\gamma}(t)\Vert}{\Vert\dot
 
 Maya computes $\kappa(t)$ at each time point. In Phase 1, $\kappa \approx 0.02$ (near-zero curvature). In Phase 2, $\kappa$ peaks at approximately 0.35 (high curvature). In Phase 3, $\kappa$ decreases to approximately 0.08 (moderate curvature).
 
-The curvature profile confirms the geometric prediction: the System 1 to System 2 transition occurs precisely when the trajectory enters a high-curvature region of the manifold. The high curvature corresponds to the conflict between utilitarian and deontological considerations, which creates competing gradients that the trajectory must navigate.
+The hypothetical curvature profile illustrates the geometric prediction: the System 1 to System 2 transition occurs precisely when the trajectory enters a high-curvature region of the manifold. The high curvature corresponds to the conflict between utilitarian and deontological considerations, which creates competing gradients that the trajectory must navigate.
 
 **Step 4: Estimate the heuristic field.** The heuristic field $h(x)$ cannot be measured directly from fMRI data, but its gradient can be estimated from the velocity field $\dot{\gamma}(t)$. In the gradient-following regime (Phase 1), the velocity is proportional to $-\nabla h$:
 
